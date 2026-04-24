@@ -1,0 +1,55 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background-color: #cbd2e7;
+}
+
+
+.sidebar {
+    background: linear-gradient(180deg, #4e73df 10%, #224abe 100%);
+    color: rgb(19, 18, 18);
+    min-height: 100vh;
+}
+
+.sidebar h4 {
+    font-weight: bold;
+}
+
+.sidebar .nav-link {
+    color: rgb(22, 21, 21);
+    padding: 10px;
+    font-weight: 500;
+    border-radius: 5px;
+}
+
+.sidebar .nav-link:hover {
+    background-color: rgba(15, 14, 14, 0.2);
+}
+
+
+.main-content {
+    background-color: #3b4358;
+}
+
+
+.dashboard-card {
+    border-left: 5px solid #445075;
+    border-radius: 12px;
+}
+
+.card {
+    border-radius: 15px;
+}
+
+
+.table thead {
+    font-size: 14px;
+}
+
+.table td {
+    font-size: 14px;
+}
+
+.badge {
+    padding: 6px 10px;
+    font-size: 12px;
+}
